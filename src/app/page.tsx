@@ -51,12 +51,12 @@ export default function LandingPage() {
           ]}
           buttonAnimation="slide-up"
           mediaItems={[
-            { imageSrc: "http://img.b2bpic.net/free-photo/meat-burger-tomato-onion-beans-walnuts-side-view_141793-2391.jpg", imageAlt: "Delicious flame-grilled burger with fresh ingredients" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/chef-puts-olive-pizza-dough-covered-with-tomato-sauce_141793-2009.jpg", imageAlt: "Authentic wood-fired pizza with melted cheese" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/udon-noodles-with-chicken-peppers-japanese-cuisine_2829-11280.jpg", imageAlt: "Aromatic stir-fried noodles in a steaming bowl" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/traditional-azerbaijani-dish-with-grilled-meat-vegetables-served-with-marinated-olives_114579-4519.jpg", imageAlt: "Complete combo meal with burger, pizza and sides" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/meat-burger-tomato-onion-beans-walnuts-side-view_141793-2391.jpg?_wi=1", imageAlt: "Delicious flame-grilled burger with fresh ingredients" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/chef-puts-olive-pizza-dough-covered-with-tomato-sauce_141793-2009.jpg?_wi=1", imageAlt: "Authentic wood-fired pizza with melted cheese" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/udon-noodles-with-chicken-peppers-japanese-cuisine_2829-11280.jpg?_wi=1", imageAlt: "Aromatic stir-fried noodles in a steaming bowl" },
+            { imageSrc: "http://img.b2bpic.net/free-photo/traditional-azerbaijani-dish-with-grilled-meat-vegetables-served-with-marinated-olives_114579-4519.jpg?_wi=1", imageAlt: "Complete combo meal with burger, pizza and sides" },
             { imageSrc: "http://img.b2bpic.net/free-photo/side-view-raw-meat-dish-turkish-cuisines-cig-kofte-with-lemon-lettuce_140725-12127.jpg", imageAlt: "Grilled meat skewers and appetizers" },
-            { imageSrc: "http://img.b2bpic.net/free-photo/meat-burger-tomato-onion-beans-walnuts-side-view_141793-2391.jpg", imageAlt: "Premium grilled burger with fresh toppings" }
+            { imageSrc: "http://img.b2bpic.net/free-photo/meat-burger-tomato-onion-beans-walnuts-side-view_141793-2391.jpg?_wi=2", imageAlt: "Premium grilled burger with fresh toppings" }
           ]}
           mediaAnimation="opacity"
         />
@@ -74,10 +74,10 @@ export default function LandingPage() {
           ]}
           buttonAnimation="slide-up"
           products={[
-            { id: "pizza", name: "Grilled Pizza", price: "₹299", variant: "Vegetarian & Non-Veg", imageSrc: "http://img.b2bpic.net/free-photo/chef-puts-olive-pizza-dough-covered-with-tomato-sauce_141793-2009.jpg", imageAlt: "Authentic wood-fired pizza" },
-            { id: "burger", name: "Flame Grilled Burger", price: "₹249", variant: "Single, Double & Triple", imageSrc: "http://img.b2bpic.net/free-photo/meat-burger-tomato-onion-beans-walnuts-side-view_141793-2391.jpg", imageAlt: "Juicy grilled burger" },
-            { id: "noodles", name: "Asian Noodles", price: "₹199", variant: "Vegetarian & Non-Veg", imageSrc: "http://img.b2bpic.net/free-photo/udon-noodles-with-chicken-peppers-japanese-cuisine_2829-11280.jpg", imageAlt: "Steaming aromatic noodles" },
-            { id: "combo", name: "Family Combo", price: "₹599", variant: "Serves 4 People", imageSrc: "http://img.b2bpic.net/free-photo/traditional-azerbaijani-dish-with-grilled-meat-vegetables-served-with-marinated-olives_114579-4519.jpg", imageAlt: "Complete family meal combo" }
+            { id: "pizza", name: "Grilled Pizza", price: "₹299", variant: "Vegetarian & Non-Veg", imageSrc: "http://img.b2bpic.net/free-photo/chef-puts-olive-pizza-dough-covered-with-tomato-sauce_141793-2009.jpg?_wi=2", imageAlt: "Authentic wood-fired pizza" },
+            { id: "burger", name: "Flame Grilled Burger", price: "₹249", variant: "Single, Double & Triple", imageSrc: "http://img.b2bpic.net/free-photo/meat-burger-tomato-onion-beans-walnuts-side-view_141793-2391.jpg?_wi=3", imageAlt: "Juicy grilled burger" },
+            { id: "noodles", name: "Asian Noodles", price: "₹199", variant: "Vegetarian & Non-Veg", imageSrc: "http://img.b2bpic.net/free-photo/udon-noodles-with-chicken-peppers-japanese-cuisine_2829-11280.jpg?_wi=2", imageAlt: "Steaming aromatic noodles" },
+            { id: "combo", name: "Family Combo", price: "₹599", variant: "Serves 4 People", imageSrc: "http://img.b2bpic.net/free-photo/traditional-azerbaijani-dish-with-grilled-meat-vegetables-served-with-marinated-olives_114579-4519.jpg?_wi=2", imageAlt: "Complete family meal combo" }
           ]}
           gridVariant="four-items-2x2-equal-grid"
           animationType="slide-up"
@@ -103,7 +103,7 @@ export default function LandingPage() {
             { id: "friendly", title: "😊 Friendly Service", content: "Our staff treats every customer with warmth and respect. We're here to make your dining experience memorable." },
             { id: "affordable", title: "💰 Pocket-Friendly Prices", content: "Enjoy delicious meals at affordable prices. Quality food doesn't have to be expensive. ₹200-400 range for most items." }
           ]}
-          imageSrc="http://img.b2bpic.net/free-photo/traditional-azerbaijani-dish-with-grilled-meat-vegetables-served-with-marinated-olives_114579-4519.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/traditional-azerbaijani-dish-with-grilled-meat-vegetables-served-with-marinated-olives_114579-4519.jpg?_wi=3"
           imageAlt="Grill 'N' Thrill special combo meal"
           mediaAnimation="slide-up"
           useInvertedBackground={true}
